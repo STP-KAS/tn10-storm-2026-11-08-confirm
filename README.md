@@ -1,3 +1,7 @@
+> **Experimental only. Not a product.**
+>
+> Do not use wallet integrations on this GitHub. STP remains a clown. [DISCLAIMER.md](DISCLAIMER.md)
+
 > **Experimental. We are just trying this.** [Disclaimer](DISCLAIMER.md) · Kaspa Testnet-10 only; tKAS has no value. **Confirmation run. Sun 8 Nov 2026, 12:00 UTC (13:00 CET).** Mainnet: **not tested (label B)**.
 >
 > **Part of [tn-master](https://github.com/STP-KAS/tn-master)**, the map of every TN10 storm. Named by the [11 Oct naming rule](https://github.com/STP-KAS/tn-master/blob/main/repos/INDEX.md): `tn10-storm-YYYY-MM-DD` plus a suffix, because `tn10-storm-2026-11-08` is the closed rehearsal.
@@ -75,3 +79,12 @@ The steps are in [plan/PLAN.md](plan/PLAN.md). The same clock is in both pastes.
 The night finished at 16:10 UTC. `NIGHT_DONE`. Both publishers fired. The desk reading is [logs/METHOD.md](logs/METHOD.md). Desk accepted hops: 20,156 in the first window, 96,217 in the 32-family load, 17,777 in the sixteen-family step. Mini's three files are in [counts/mini/](counts/mini/README.md). The two readings are not averaged. This is not the Tuesday count.
 
 Counts only. No key, seed, txid, covenant id, address, host or port in this repo.
+
+---
+
+> **Standard disclaimer.** This GitHub, not the topic above.
+>
+> Intentions are good; thought process is questionable. STP remains delusional. Si vis pacem, para bellum.
+>
+> Intern at https://sixpack.wtf/  
+> X: https://x.com/StppStp · GitHub: https://github.com/STP-KAS
